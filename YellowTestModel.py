@@ -149,9 +149,9 @@ if __name__ == '__main__':
     else:
         env.output_shape = (36, 40, 1)
         env.observation_space = spaces.Box(low=0,high=255,shape=env.output_shape,dtype=np.uint8)
-        model= PPO.load('./train/best.zip', env=env)
+        model= PPO.load('./train/model13.zip', env=env)
     
-    state, [] = env.reset()
+    state, thing = env.reset()
     while True:
         action, state = model.predict(state)
         state,reward,truncated,terminated, stuff = env.step(action)

@@ -1,0 +1,91 @@
+
+---------------------------------------------------------
+---------------------------------------------------------
+Process Number: 3
+Date/time = time.struct_time(tm_year=2026, tm_mon=4, tm_mday=16, tm_hour=18, tm_min=36, tm_sec=33, tm_wday=3, tm_yday=106, tm_isdst=1)
+Map Time Percentages
+Pallet Town: 18.840579710144926%
+Viridian City: 58.51449275362319%
+Pewter City: 0.0%
+Cerulean City: 0.0%
+Route 1: 18.47826086956522%
+Route 2: 0.0%
+Route 3: 0.0%
+Red's House: F1: 1.9927536231884058%
+Pokemon Center: Viridian: 0.0%
+Gate: Route 2: 0.0%
+Gate: Route 2, North: 0.0%
+Viridian Forest: 0.0%
+Pewter Gym: 0.0%
+Pokemon Center: Pewter: 0.0%
+Mt. Moon, Entrance: 0.0%
+Mt. Moon, Somewhere: 0.0%
+Mt. Moon, Somewhere else: 0.0%
+---------------------------------------------------------
+Current Reset: 13
+Best Run Reset: 6
+---------------------------------------------------------
+Model Settings:
+
+Policy: CnnPolicy
+Verbose: 1
+Number of Steps: 20480
+Batch size: 128
+Number of Epochs: 3
+Gamma: 0.998
+Learning Rate: 0.0003
+---------------------------------------------------------
+
+Current Run Stats:
+
+Battles Fought: 5
+Battles Lost: 0
+Battles Won: 4
+Battles Drawn: 1
+Attacks Made: 8
+Tiles Found: 552
+Total Reward: 242.6423529411789
+Exploration Reward: 548
+Battle Reward: 12
+Reward Modifier: 0.4852941176470588
+---------------------------------------------------------
+First Run Stats:
+
+Battles Fought: 7
+Battles Lost: 0
+Battles Won: 6
+Battles Drawn: 1
+Attacks Made: 13
+Tiles Found: 734
+Total Reward: 350.1700000000016
+Exploration Reward: 733
+Battle Reward: 19
+Reward Modifier: 0.5541176470588236
+---------------------------------------------------------
+Best Run Stats:
+
+Battles Fought: 47
+Battles Lost: 5
+Battles Won: 42
+Battles Drawn: 1
+Attacks Made: 124
+Tiles Found: 765
+Total Reward: 485.1429411764664
+Exploration Reward: 763
+Battle Reward: 166
+Reward Modifier: 0.7229411764705882
+---------------------------------------------------------
+Average Run Stats:
+
+Battles Fought: 9.153846153846157
+Battles Lost: 0.6153846153846154
+Battles Won: 7.846153846153846
+Battles Drawn: 1.0
+Attacks Made: 20.46153846153846
+Tiles Found: 525.3846153846154
+Total Reward: 252.82049773755597
+Exploration Reward: 521.1538461538462
+Battle Reward: 28.307692307692307
+Reward Modifier: 0.5369683257918553
+---------------------------------------------------------
+---------------------------------------------------------

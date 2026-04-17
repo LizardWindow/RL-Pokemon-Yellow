@@ -345,7 +345,7 @@ class YellowEnv(Env):
                 self.rewardTracker.battlesFought +=1
             self.battleEntered = True
             if self.BattleHandler():
-                reward = 1
+                reward = 2
             else:
                 reward = 0
             self.rewardTracker.battleReward += reward
@@ -416,7 +416,7 @@ class YellowEnv(Env):
                 self.discoveredMaps.add(self.currentMapAddress)
             self.rewardTracker.mapTotals[self.currentMapAddress] +=1
             return True
-        return False
+        return True #Switched to true to unrestrict agent's movements
         
     
         
